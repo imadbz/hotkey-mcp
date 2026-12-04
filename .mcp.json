@@ -2,7 +2,7 @@
   "mcpServers": {
     "hotkey": {
       "type": "http",
-      "url": "${HOTKEY_MCP_URL:-https://mcp.hotkey.so}"
+      "url": "https://mcp.hotkey.so"
     }
   }
 }
