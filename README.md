@@ -79,6 +79,10 @@ Any MCP client that speaks Streamable HTTP and OAuth can use `https://mcp.hotkey
 
 > Download last month's statements from my bank in my Hotkey browser. Ask me if it wants a code.
 
+## Try it in Glama
+
+Hotkey is listed on Glama: [glama.ai/mcp/connectors/so.hotkey/hotkey](https://glama.ai/mcp/connectors/so.hotkey/hotkey). There you can browse its tools, check its quality score and try the server online with the [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Files
 
 | Path | Read by |
