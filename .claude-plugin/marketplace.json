@@ -1,0 +1,15 @@
+{
+  "name": "hotkey",
+  "owner": { "name": "Hotkey", "email": "hello@hotkey.so" },
+  "metadata": { "description": "Hotkey's plugins for Claude Code." },
+  "plugins": [
+    {
+      "name": "hotkey",
+      "source": "./",
+      "description": "Always-on cloud browsers signed in to your sites. Adds the Hotkey MCP server, a skill for using it well, and /hotkey:setup.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "homepage": "https://docs.hotkey.so"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "hotkey",
+  "version": "0.1.0",
+  "description": "Always-on cloud browsers signed in to your sites, for your AI agents. When a site wants a code or your OK, you step in from your phone.",
+  "author": { "name": "Hotkey", "email": "hello@hotkey.so", "url": "https://hotkey.so" },
+  "homepage": "https://hotkey.so",
+  "repository": "https://github.com/imadbz/hotkey-mcp",
+  "license": "MIT",
+  "keywords": ["browser", "cloud-browser", "browser-automation", "mcp", "sign-in", "human-in-the-loop"]
+}

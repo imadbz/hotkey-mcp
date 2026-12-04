@@ -1,0 +1,21 @@
+{
+  "name": "hotkey",
+  "version": "0.1.0",
+  "description": "Always-on cloud browsers signed in to your sites. Adds the Hotkey MCP server, a skill for using it well, and /hotkey:setup.",
+  "author": {
+    "name": "Hotkey",
+    "email": "hello@hotkey.so",
+    "url": "https://hotkey.so"
+  },
+  "homepage": "https://docs.hotkey.so",
+  "license": "MIT",
+  "keywords": [
+    "browser",
+    "mcp",
+    "automation",
+    "web",
+    "sign-in",
+    "human-in-the-loop"
+  ],
+  "repository": "https://github.com/imadbz/hotkey-mcp"
+}
