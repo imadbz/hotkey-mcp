@@ -13,6 +13,26 @@ When a site wants something only you can do, such as a code sent to your phone o
 
 This repository holds only the files that MCP directories and plugin marketplaces read. Hotkey itself runs as a hosted service.
 
+## Screenshots
+
+Claude works in your Work browser while you watch in the console:
+
+![Claude reads Wikipedia in the Work browser, shown in the Hotkey console](screenshots/1-agent-working.png)
+
+When GitHub wants a sign-in, Claude asks you with a card in the chat:
+
+![The ask card in a chat: GitHub's sign-in page, with Skip, I'm done and Take over](screenshots/2-ask-card-in-chat.png)
+
+The same ask in Needs you on a laptop, and on your phone from the alert's link:
+
+![Needs you with the ask open on GitHub's sign-in page](screenshots/3-needs-you.png)
+
+![The ask on a phone: just that tab, with Done](screenshots/4-phone-hand-link.png)
+
+One browser per identity, each with its own sign-ins:
+
+![The browsers list: Work, Personal and Acme Inc](screenshots/5-browsers.png)
+
 ## Connect your agent
 
 Make an account at [console.hotkey.so/sign-up](https://console.hotkey.so/sign-up), then add the server to your agent.
@@ -92,7 +112,7 @@ Hotkey is listed on Glama: [glama.ai/mcp/connectors/so.hotkey/hotkey](https://gl
 | `.cursor-plugin/plugin.json` | Cursor |
 | `skills/hotkey/SKILL.md` | Claude Code, skills.sh and any client that loads Agent Skills |
 | `server.json` | The official MCP Registry, where Hotkey is `so.hotkey/hotkey` |
-| `icons/` | Directory listings |
+| `icons/`, `screenshots/` | Directory listings |
 
 ## Links
 
